@@ -1,0 +1,14 @@
+threat-watch
+Copyright 2026 Noxwarden
+
+This product compiles data from third-party public sources. Each item links to its source record.
+
+- CISA Known Exploited Vulnerabilities Catalog — Cybersecurity and Infrastructure Security Agency (U.S.)
+  https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- EU Vulnerability Database — European Union Agency for Cybersecurity (ENISA)
+  https://euvd.enisa.europa.eu/
+- AI Incident Database — Responsible AI Collaborative
+  https://incidentdatabase.ai/
+- Browser release data — Google (Chrome Version History API), Mozilla (product-details), Microsoft (Edge update API)
+
+The source data remains subject to the terms of its publishers; the Apache License 2.0 covers only the code in this repository.

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Noxwarden threat watch</title>
+  <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
+  <id>https://github.com/NoxwardenHQ/threat-watch</id>
+  <updated>2026-12-20T10:17:30Z</updated>
+  <link href="https://github.com/NoxwardenHQ/threat-watch" />
+  <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
+  <author>
+    <name>Noxwarden</name>
+    <uri>https://noxwarden.com</uri>
+  </author>
+  <entry>
+    <id>urn:sha1:0843feeb28bf784f6ac9f729e17f2b0e95c4140c</id>
+    <title>Linksys MR6350 1.1.3.216612/1.1.3.216943 — critical vulnerability · CVSS 10.0 · CVE-2026-155989</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162219" />
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:e3fdb70702b6b5dd5e90f98cefe4b5357cee11ed</id>
+    <title>A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943 · CVSS 9.4 · CVE-2026-155988</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162218" />
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:52d7190dd0b68a9fb4a49357978199475f33bb38</id>
+    <title>TRENDnet TEW-921DAP 2.18B03 — critical vulnerability · CVSS 10.0 · CVE-2026-155984</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162209" />
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:63f1e7167adf0cab6fd2e1d3030e56b700a27678</id>
+    <title>MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47 — critical vulnerability · CVSS 9.4 · CVE-2026-155970</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162074" />
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:e31bfe2bf1ab55b56216db25e40d900588985949</id>
+    <title>DrayTek Vigor2960 1.5.1.6 — critical vulnerability · CVSS 9.4 · CVE-2026-155969</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162052" />
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:e9c4692979ef1abc273240db1b920ac8a3301235</id>
+    <title>CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms</title>
+    <link href="https://incidentdatabase.ai/cite/1909#8752" />
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:591085b00e825fbabc7ac6925b99729a600c3a2f</id>
+    <title>OpenAI agents went the long way round for UN data</title>
+    <link href="https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452" />
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:e7a48647dbcafbc1f33bee2a7a2c4a1b3d8d48b3</id>
+    <title>Mitel MiCollab — SQL Injection · CVE-2026-146857</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:746469f0dc5e94e308815d4a846773a7520d8c98</id>
+    <title>Mitel MiCollab — OS Command Injection · CVE-2026-146859</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:7c7a1bb22af2a42b2e6c969d4433d20c8e7beb9e</id>
+    <title>Mitel MiCollab and MiVoice — Unrestricted Upload of File with Dangerous Type · CVE-2026-146868</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:829fdade57b71f809786c1b9453227b8b9a65fab</id>
+    <title>Mitel MiCollab — Use of Hard-coded Credentials · CVE-2026-146879</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:2e697c0768a0c1299adea0727884983764af8cd0</id>
+    <title>Mitel MiCollab — OS Command Injection · CVE-2026-146888</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146888" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:a03780e233425f03917809ef51f8a4990f76a28e</id>
+    <title>Acronis Backup — Improper Authorization · CVE-2026-152070</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:1abb58d726360589e79b94e41c094799ca2c9934</id>
+    <title>Acronis Backup — OS Command Injection · CVE-2026-152079</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152079" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:a8fa579b170711b33e2bb396948f5cef8a585be9</id>
+    <title>Mitel MiCollab — Initialization of a Resource with an Insecure Default · CVE-2026-155111</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155111" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:922ac5839fb23548d260e8974a03c7722778aeca</id>
+    <title>Mitel MiCollab — OS Command Injection · CVE-2026-155112</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155112" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:c497b25c8b504aa064808dd479854099e3b46864</id>
+    <title>Mitel MiCollab — Untrusted Search Path · CVE-2026-155117</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:a56083a12391eb708222aa296624f52a60398a81</id>
+    <title>Italian judge censured for using AI to help write rulings</title>
+    <link href="https://incidentdatabase.ai/cite/1908#8750" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:03363a3793cddd386735eda4dae2e5638f5bb682</id>
+    <title>Ping Identity PingAM — Incomplete List of Disallowed Inputs · CVE-2026-133146</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:70c5a5cb3534f3ec04bc3a3c838db8857d0dc328</id>
+    <title>Barracuda Networks Email Security Gateway (ESG) — OS Command Injection · CVE-2026-151754</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:9147f0d73e991c1fe0ff12c79695c0db4a5b0527</id>
+    <title>Drupal Core — Missing Authorization · CVE-2026-154269</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d</id>
+    <title>AI targeting by Russian drones puts Ukrainians in greater peril, experts warn</title>
+    <link href="https://incidentdatabase.ai/cite/1907#8736" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:2f0fc98652c2308eae6ad3af9332619e4de11898</id>
+    <title>Claris FileMaker Server — Authorization Bypass Through User-Controlled Key · CVE-2026-86934</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:50f94c3626276985a0c1613f8214326d9be2ba0a</id>
+    <title>Three detained over fire department hack to solicit funeral clients</title>
+    <link href="https://incidentdatabase.ai/cite/1903#8716" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:d6cab3d0dd6febc70b472a7668defe847e2d51cc</id>
+    <title>How Hackers Are Stealing Your Deepest Secrets</title>
+    <link href="https://incidentdatabase.ai/cite/1904#8717" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:28650f632d13187ab1d600efc202736ab6f427b9</id>
+    <title>Student data exposed in cyberattack on James Cook University’s Singapore, Australia systems</title>
+    <link href="https://incidentdatabase.ai/cite/1905#8722" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+</feed>
