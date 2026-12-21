@@ -3,7 +3,7 @@
   <title>Noxwarden threat watch</title>
   <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
   <id>https://github.com/NoxwardenHQ/threat-watch</id>
-  <updated>2026-12-20T10:42:54Z</updated>
+  <updated>2026-12-21T06:16:23Z</updated>
   <link href="https://github.com/NoxwardenHQ/threat-watch" />
   <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
   <author>
@@ -11,46 +11,28 @@
     <uri>https://noxwarden.com</uri>
   </author>
   <entry>
-    <id>urn:sha1:0843feeb28bf784f6ac9f729e17f2b0e95c4140c</id>
-    <title>Linksys MR6350 1.1.3.216612/1.1.3.216943 — critical vulnerability · CVSS 10.0 · CVE-2026-155989</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162219" />
-    <updated>2026-12-20T00:00:00Z</updated>
+    <id>urn:sha1:ffff206f4a3e3e671217308ab3871d35faed442e</id>
+    <title>TOTOLINK CA3000X-PoE 9.4.0cu.905 — critical vulnerability · CVSS 10.0 · CVE-2026-156281</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162684" />
+    <updated>2026-12-21T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:e3fdb70702b6b5dd5e90f98cefe4b5357cee11ed</id>
-    <title>A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943 · CVSS 9.4 · CVE-2026-155988</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162218" />
-    <updated>2026-12-20T00:00:00Z</updated>
+    <id>urn:sha1:b586841177d14137fa7b7f06d1c5c4143f630c60</id>
+    <title>Quantum CatDV Server before 10.8.1 does not properly restrict creation of user… · CVSS 9.1 · CVE-2026-156441</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162503" />
+    <updated>2026-12-21T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:52d7190dd0b68a9fb4a49357978199475f33bb38</id>
-    <title>TRENDnet TEW-921DAP 2.18B03 — critical vulnerability · CVSS 10.0 · CVE-2026-155984</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162209" />
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:63f1e7167adf0cab6fd2e1d3030e56b700a27678</id>
-    <title>MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47 — critical vulnerability · CVSS 9.4 · CVE-2026-155970</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162074" />
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:e31bfe2bf1ab55b56216db25e40d900588985949</id>
-    <title>DrayTek Vigor2960 1.5.1.6 — critical vulnerability · CVSS 9.4 · CVE-2026-155969</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162052" />
-    <updated>2026-12-20T00:00:00Z</updated>
+    <id>urn:sha1:81ab615e070f41441f6889084568d3cfda9e6dcf</id>
+    <title>Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033 — critical… · CVSS 10.0 · CVE-2026-156256</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162502" />
+    <updated>2026-12-21T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
@@ -243,5 +225,23 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:893eb95d75bdacbccc6fafb90467cce87e3e33d5</id>
+    <title>getpocket — Pocket through 8.33.0.0 allows XSS because "Save to Pocket"… · CVSS 9.2 · CVE-2026-82090</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-67403" />
+    <updated>2026-08-28T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:36088d789f8e0fdb49ce4302d3b8c4c9d07ad1b3</id>
+    <title>LiteSpeed Technologies — LiteSpeed User-End cPanel Plugin before 2.4.5 allows… · CVSS 10.0 · CVE-2026-48172</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31204" />
+    <updated>2026-05-21T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
   </entry>
 </feed>
