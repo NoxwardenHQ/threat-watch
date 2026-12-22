@@ -13,10 +13,10 @@
  ],
  "items": [
   {
-   "id": "urn:sha1:ffff206f4a3e3e671217308ab3871d35faed442e",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162684",
-   "title": "TOTOLINK CA3000X-PoE 9.4.0cu.905 — critical vulnerability · CVSS 10.0 · CVE-2026-156281",
-   "content_text": "CRITICAL · ENISA EUVD · TOTOLINK CA3000X-PoE 9.4.0cu.905 — critical vulnerability · CVSS 10.0 · CVE-2026-156281",
+   "id": "urn:sha1:c4c8b75061c83c2b863234f61d5d651f236a2490",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-163271",
+   "title": "Sonatype — Nexus Repository 3 does not properly invalidate format-specific… · CVSS 9.1 · CVE-2026-154392",
+   "content_text": "CRITICAL · ENISA EUVD · Sonatype — Nexus Repository 3 does not properly invalidate format-specific… · CVSS 9.1 · CVE-2026-154392",
    "date_published": "2026-12-21T00:00:00Z",
    "tags": [
     "CRITICAL",
@@ -35,14 +35,25 @@
    ]
   },
   {
-   "id": "urn:sha1:81ab615e070f41441f6889084568d3cfda9e6dcf",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162502",
-   "title": "Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033 — critical… · CVSS 10.0 · CVE-2026-156256",
-   "content_text": "CRITICAL · ENISA EUVD · Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033 — critical… · CVSS 10.0 · CVE-2026-156256",
+   "id": "urn:sha1:6cd26faec648f7844324af183c051153f9a0eca6",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-163143",
+   "title": "Apache Software Foundation — Improper Neutralization of Special Elements used… · CVSS 9.8 · CVE-2026-134176",
+   "content_text": "CRITICAL · ENISA EUVD · Apache Software Foundation — Improper Neutralization of Special Elements used… · CVSS 9.8 · CVE-2026-134176",
    "date_published": "2026-12-21T00:00:00Z",
    "tags": [
     "CRITICAL",
     "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:fa52ef244d54114d48b0f96d6324331c9185c17f",
+   "url": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+   "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+   "content_text": "AI INCIDENT · AI Incident Database · TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+   "date_published": "2026-12-21T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
    ]
   },
   {
@@ -178,6 +189,17 @@
    ]
   },
   {
+   "id": "urn:sha1:ff7b5654c46658e373a8edd0d91bfd6af0948578",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161378",
+   "title": "Hewlett Packard Enterprise (HPE) — A security vulnerability in HPE Integrated… · CVSS 9.2 · CVE-2026-155706",
+   "content_text": "CRITICAL · ENISA EUVD · Hewlett Packard Enterprise (HPE) — A security vulnerability in HPE Integrated… · CVSS 9.2 · CVE-2026-155706",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
    "id": "urn:sha1:a56083a12391eb708222aa296624f52a60398a81",
    "url": "https://incidentdatabase.ai/cite/1908#8750",
    "title": "Italian judge censured for using AI to help write rulings",
@@ -222,6 +244,17 @@
    ]
   },
   {
+   "id": "urn:sha1:c771b4fc384d8d0981309fe5e40b879198901454",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160273",
+   "title": "The management console REST API of SonicWall SMA 1000 Series appliances… · CVSS 9.8 · CVE-2026-152654",
+   "content_text": "CRITICAL · ENISA EUVD · The management console REST API of SonicWall SMA 1000 Series appliances… · CVSS 9.8 · CVE-2026-152654",
+   "date_published": "2026-12-17T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
    "id": "urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d",
    "url": "https://incidentdatabase.ai/cite/1907#8736",
    "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
@@ -263,39 +296,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:28650f632d13187ab1d600efc202736ab6f427b9",
-   "url": "https://incidentdatabase.ai/cite/1905#8722",
-   "title": "Student data exposed in cyberattack on James Cook University’s Singapore, Australia systems",
-   "content_text": "AI INCIDENT · AI Incident Database · Student data exposed in cyberattack on James Cook University’s Singapore, Australia systems",
-   "date_published": "2026-12-16T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:893eb95d75bdacbccc6fafb90467cce87e3e33d5",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-67403",
-   "title": "getpocket — Pocket through 8.33.0.0 allows XSS because \"Save to Pocket\"… · CVSS 9.2 · CVE-2026-82090",
-   "content_text": "CRITICAL · ENISA EUVD · getpocket — Pocket through 8.33.0.0 allows XSS because \"Save to Pocket\"… · CVSS 9.2 · CVE-2026-82090",
-   "date_published": "2026-08-28T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:36088d789f8e0fdb49ce4302d3b8c4c9d07ad1b3",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31204",
-   "title": "LiteSpeed Technologies — LiteSpeed User-End cPanel Plugin before 2.4.5 allows… · CVSS 10.0 · CVE-2026-48172",
-   "content_text": "CRITICAL · ENISA EUVD · LiteSpeed Technologies — LiteSpeed User-End cPanel Plugin before 2.4.5 allows… · CVSS 10.0 · CVE-2026-48172",
-   "date_published": "2026-05-21T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
    ]
   }
  ]

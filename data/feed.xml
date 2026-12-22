@@ -3,7 +3,7 @@
   <title>Noxwarden threat watch</title>
   <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
   <id>https://github.com/NoxwardenHQ/threat-watch</id>
-  <updated>2026-12-21T06:16:23Z</updated>
+  <updated>2026-12-22T06:04:04Z</updated>
   <link href="https://github.com/NoxwardenHQ/threat-watch" />
   <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
   <author>
@@ -11,9 +11,9 @@
     <uri>https://noxwarden.com</uri>
   </author>
   <entry>
-    <id>urn:sha1:ffff206f4a3e3e671217308ab3871d35faed442e</id>
-    <title>TOTOLINK CA3000X-PoE 9.4.0cu.905 — critical vulnerability · CVSS 10.0 · CVE-2026-156281</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162684" />
+    <id>urn:sha1:c4c8b75061c83c2b863234f61d5d651f236a2490</id>
+    <title>Sonatype — Nexus Repository 3 does not properly invalidate format-specific… · CVSS 9.1 · CVE-2026-154392</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-163271" />
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
@@ -29,13 +29,22 @@
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:81ab615e070f41441f6889084568d3cfda9e6dcf</id>
-    <title>Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033 — critical… · CVSS 10.0 · CVE-2026-156256</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162502" />
+    <id>urn:sha1:6cd26faec648f7844324af183c051153f9a0eca6</id>
+    <title>Apache Software Foundation — Improper Neutralization of Special Elements used… · CVSS 9.8 · CVE-2026-134176</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-163143" />
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:fa52ef244d54114d48b0f96d6324331c9185c17f</id>
+    <title>TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs</title>
+    <link href="https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
   </entry>
   <entry>
     <id>urn:sha1:e9c4692979ef1abc273240db1b920ac8a3301235</id>
@@ -146,6 +155,15 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
+    <id>urn:sha1:ff7b5654c46658e373a8edd0d91bfd6af0948578</id>
+    <title>Hewlett Packard Enterprise (HPE) — A security vulnerability in HPE Integrated… · CVSS 9.2 · CVE-2026-155706</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161378" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
     <id>urn:sha1:a56083a12391eb708222aa296624f52a60398a81</id>
     <title>Italian judge censured for using AI to help write rulings</title>
     <link href="https://incidentdatabase.ai/cite/1908#8750" />
@@ -182,6 +200,15 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
+    <id>urn:sha1:c771b4fc384d8d0981309fe5e40b879198901454</id>
+    <title>The management console REST API of SonicWall SMA 1000 Series appliances… · CVSS 9.8 · CVE-2026-152654</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160273" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
     <id>urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d</id>
     <title>AI targeting by Russian drones puts Ukrainians in greater peril, experts warn</title>
     <link href="https://incidentdatabase.ai/cite/1907#8736" />
@@ -216,32 +243,5 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:28650f632d13187ab1d600efc202736ab6f427b9</id>
-    <title>Student data exposed in cyberattack on James Cook University’s Singapore, Australia systems</title>
-    <link href="https://incidentdatabase.ai/cite/1905#8722" />
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:893eb95d75bdacbccc6fafb90467cce87e3e33d5</id>
-    <title>getpocket — Pocket through 8.33.0.0 allows XSS because "Save to Pocket"… · CVSS 9.2 · CVE-2026-82090</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-67403" />
-    <updated>2026-08-28T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:36088d789f8e0fdb49ce4302d3b8c4c9d07ad1b3</id>
-    <title>LiteSpeed Technologies — LiteSpeed User-End cPanel Plugin before 2.4.5 allows… · CVSS 10.0 · CVE-2026-48172</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-31204" />
-    <updated>2026-05-21T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
   </entry>
 </feed>
