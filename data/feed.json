@@ -13,33 +13,44 @@
  ],
  "items": [
   {
-   "id": "urn:sha1:c4c8b75061c83c2b863234f61d5d651f236a2490",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-163271",
-   "title": "Sonatype — Nexus Repository 3 does not properly invalidate format-specific… · CVSS 9.1 · CVE-2026-154392",
-   "content_text": "CRITICAL · ENISA EUVD · Sonatype — Nexus Repository 3 does not properly invalidate format-specific… · CVSS 9.1 · CVE-2026-154392",
-   "date_published": "2026-12-21T00:00:00Z",
+   "id": "urn:sha1:d3cfc936a88f9817c26d6239e525e4a3ef105949",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "title": "ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442",
+   "content_text": "EXPLOITED · CISA KEV · ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442",
+   "date_published": "2026-12-22T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:aa7ce6819e9e6cedc850251619bde8a37dace5be",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "title": "Apple iOS and iPadOS — SQL Injection · CVE-2026-145459",
+   "content_text": "EXPLOITED · CISA KEV · Apple iOS and iPadOS — SQL Injection · CVE-2026-145459",
+   "date_published": "2026-12-22T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:a70cd544ffc23bf76f27120f7b022d8a9a3d817c",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165096",
+   "title": "usmannasir cyberpanel — critical vulnerability · CVSS 9.4 · CVE-2026-157164",
+   "content_text": "CRITICAL · ENISA EUVD · usmannasir cyberpanel — critical vulnerability · CVSS 9.4 · CVE-2026-157164",
+   "date_published": "2026-12-22T00:00:00Z",
    "tags": [
     "CRITICAL",
     "ENISA EUVD"
    ]
   },
   {
-   "id": "urn:sha1:b586841177d14137fa7b7f06d1c5c4143f630c60",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-162503",
-   "title": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user… · CVSS 9.1 · CVE-2026-156441",
-   "content_text": "CRITICAL · ENISA EUVD · Quantum CatDV Server before 10.8.1 does not properly restrict creation of user… · CVSS 9.1 · CVE-2026-156441",
-   "date_published": "2026-12-21T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:6cd26faec648f7844324af183c051153f9a0eca6",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-163143",
-   "title": "Apache Software Foundation — Improper Neutralization of Special Elements used… · CVSS 9.8 · CVE-2026-134176",
-   "content_text": "CRITICAL · ENISA EUVD · Apache Software Foundation — Improper Neutralization of Special Elements used… · CVSS 9.8 · CVE-2026-134176",
-   "date_published": "2026-12-21T00:00:00Z",
+   "id": "urn:sha1:fe31d376ecceaac1e5465775b78f88dc01f855e9",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165080",
+   "title": "kalcaddle — Kodbox before 1.71.04 contains an authentication bypass… · CVSS 9.3 · CVE-2026-158243",
+   "content_text": "CRITICAL · ENISA EUVD · kalcaddle — Kodbox before 1.71.04 contains an authentication bypass… · CVSS 9.3 · CVE-2026-158243",
+   "date_published": "2026-12-22T00:00:00Z",
    "tags": [
     "CRITICAL",
     "ENISA EUVD"
@@ -189,10 +200,10 @@
    ]
   },
   {
-   "id": "urn:sha1:ff7b5654c46658e373a8edd0d91bfd6af0948578",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161378",
-   "title": "Hewlett Packard Enterprise (HPE) — A security vulnerability in HPE Integrated… · CVSS 9.2 · CVE-2026-155706",
-   "content_text": "CRITICAL · ENISA EUVD · Hewlett Packard Enterprise (HPE) — A security vulnerability in HPE Integrated… · CVSS 9.2 · CVE-2026-155706",
+   "id": "urn:sha1:afc7f8e89646d1a92a353bbc58abdd392a365c6a",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161400",
+   "title": "ggml-org — llama.cpp b12658 through b13638 contains an out-of-bounds read and… · CVSS 9.3 · CVE-2026-155920",
+   "content_text": "CRITICAL · ENISA EUVD · ggml-org — llama.cpp b12658 through b13638 contains an out-of-bounds read and… · CVSS 9.3 · CVE-2026-155920",
    "date_published": "2026-12-18T00:00:00Z",
    "tags": [
     "CRITICAL",
@@ -208,17 +219,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:03363a3793cddd386735eda4dae2e5638f5bb682",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "title": "Ping Identity PingAM — Incomplete List of Disallowed Inputs · CVE-2026-133146",
-   "content_text": "EXPLOITED · CISA KEV · Ping Identity PingAM — Incomplete List of Disallowed Inputs · CVE-2026-133146",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
    ]
   },
   {
@@ -244,17 +244,6 @@
    ]
   },
   {
-   "id": "urn:sha1:c771b4fc384d8d0981309fe5e40b879198901454",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160273",
-   "title": "The management console REST API of SonicWall SMA 1000 Series appliances… · CVSS 9.8 · CVE-2026-152654",
-   "content_text": "CRITICAL · ENISA EUVD · The management console REST API of SonicWall SMA 1000 Series appliances… · CVSS 9.8 · CVE-2026-152654",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
    "id": "urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d",
    "url": "https://incidentdatabase.ai/cite/1907#8736",
    "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
@@ -263,17 +252,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:2f0fc98652c2308eae6ad3af9332619e4de11898",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-   "title": "Claris FileMaker Server — Authorization Bypass Through User-Controlled Key · CVE-2026-86934",
-   "content_text": "EXPLOITED · CISA KEV · Claris FileMaker Server — Authorization Bypass Through User-Controlled Key · CVE-2026-86934",
-   "date_published": "2026-12-16T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
    ]
   },
   {
@@ -296,6 +274,28 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
+   ]
+  },
+  {
+   "id": "urn:sha1:248e392c0204f1a42a552efab3b419a2f71e48de",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139782",
+   "title": "389 Directory Server — critical vulnerability · CVSS 9.8 · CVE-2026-115422",
+   "content_text": "CRITICAL · ENISA EUVD · 389 Directory Server — critical vulnerability · CVSS 9.8 · CVE-2026-115422",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:c814f59874ced486178d4d09535853d41b679dfa",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136489",
+   "title": "twentyhq — Twenty before 2.50.0 in multi-workspace mode contains an… · CVSS 9.1 · CVE-2026-137584",
+   "content_text": "CRITICAL · ENISA EUVD · twentyhq — Twenty before 2.50.0 in multi-workspace mode contains an… · CVSS 9.1 · CVE-2026-137584",
+   "date_published": "2026-11-26T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
    ]
   }
  ]
