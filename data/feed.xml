@@ -3,13 +3,67 @@
   <title>Noxwarden threat watch</title>
   <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
   <id>https://github.com/NoxwardenHQ/threat-watch</id>
-  <updated>2026-12-23T06:03:59Z</updated>
+  <updated>2026-12-24T06:05:45Z</updated>
   <link href="https://github.com/NoxwardenHQ/threat-watch" />
   <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
   <author>
     <name>Noxwarden</name>
     <uri>https://noxwarden.com</uri>
   </author>
+  <entry>
+    <id>urn:sha1:d7358e9bf155fe446b96cd70b9529511090bb681</id>
+    <title>Six Apart Movable Type — OS Command Injection · CVE-2026-125615</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:74e7501c614030d7fceffb565db8c1919e36eb46</id>
+    <title>Six Apart Movable Type — Observable Discrepancy · CVE-2026-144980</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:c9dfc1b585b6832fc4cd073cedfc16d935d370f2</id>
+    <title>Quantum CatDV — Server Missing Authentication for Critical Function · CVE-2026-156441</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:935a69dfc4e0119d7b3015f17f0828f4747441cf</id>
+    <title>Quantum CatDV — Server Improper Neutralization of Special Elements used in an SQL Command ·…</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:7b9036b76c273d4e68369cf4fc2fcac0a9a97c1a</id>
+    <title>IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM… · CVSS 9.0 · CVE-2026-16995</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165833" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:e784ae3be52d1fbb5ea4609ce4d42b3d4b38d01a</id>
+    <title>IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM… · CVSS 9.8 · CVE-2026-125351</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165822" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
   <entry>
     <id>urn:sha1:d3cfc936a88f9817c26d6239e525e4a3ef105949</id>
     <title>ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442</title>
@@ -27,24 +81,6 @@
     <summary>EXPLOITED · CISA KEV</summary>
     <category term="EXPLOITED" />
     <category term="CISA KEV" />
-  </entry>
-  <entry>
-    <id>urn:sha1:a70cd544ffc23bf76f27120f7b022d8a9a3d817c</id>
-    <title>usmannasir cyberpanel — critical vulnerability · CVSS 9.4 · CVE-2026-157164</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165096" />
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:fe31d376ecceaac1e5465775b78f88dc01f855e9</id>
-    <title>kalcaddle — Kodbox before 1.71.04 contains an authentication bypass… · CVSS 9.3 · CVE-2026-158243</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165080" />
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
   </entry>
   <entry>
     <id>urn:sha1:fa52ef244d54114d48b0f96d6324331c9185c17f</id>
@@ -72,24 +108,6 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:e7a48647dbcafbc1f33bee2a7a2c4a1b3d8d48b3</id>
-    <title>Mitel MiCollab — SQL Injection · CVE-2026-146857</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857" />
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>EXPLOITED · CISA KEV</summary>
-    <category term="EXPLOITED" />
-    <category term="CISA KEV" />
-  </entry>
-  <entry>
-    <id>urn:sha1:746469f0dc5e94e308815d4a846773a7520d8c98</id>
-    <title>Mitel MiCollab — OS Command Injection · CVE-2026-146859</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859" />
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>EXPLOITED · CISA KEV</summary>
-    <category term="EXPLOITED" />
-    <category term="CISA KEV" />
   </entry>
   <entry>
     <id>urn:sha1:7c7a1bb22af2a42b2e6c969d4433d20c8e7beb9e</id>
@@ -164,12 +182,12 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
-    <id>urn:sha1:afc7f8e89646d1a92a353bbc58abdd392a365c6a</id>
-    <title>ggml-org — llama.cpp b12658 through b13638 contains an out-of-bounds read and… · CVSS 9.3 · CVE-2026-155920</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161400" />
+    <id>urn:sha1:b8c728e43dce526b36db4ed08bbaf1a04cf49918</id>
+    <title>A command injection vulnerability in the Audio, Web, and Video Conferencing… · CVSS 7.2 · CVE-2026-146859</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161181" />
     <updated>2026-12-18T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
+    <summary>EU · EXPLOITED · ENISA EUVD</summary>
+    <category term="EU · EXPLOITED" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
@@ -180,24 +198,6 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:70c5a5cb3534f3ec04bc3a3c838db8857d0dc328</id>
-    <title>Barracuda Networks Email Security Gateway (ESG) — OS Command Injection · CVE-2026-151754</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754" />
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>EXPLOITED · CISA KEV</summary>
-    <category term="EXPLOITED" />
-    <category term="CISA KEV" />
-  </entry>
-  <entry>
-    <id>urn:sha1:9147f0d73e991c1fe0ff12c79695c0db4a5b0527</id>
-    <title>Drupal Core — Missing Authorization · CVE-2026-154269</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269" />
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>EXPLOITED · CISA KEV</summary>
-    <category term="EXPLOITED" />
-    <category term="CISA KEV" />
   </entry>
   <entry>
     <id>urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d</id>
@@ -225,23 +225,5 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:248e392c0204f1a42a552efab3b419a2f71e48de</id>
-    <title>389 Directory Server — critical vulnerability · CVSS 9.8 · CVE-2026-115422</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139782" />
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:c814f59874ced486178d4d09535853d41b679dfa</id>
-    <title>twentyhq — Twenty before 2.50.0 in multi-workspace mode contains an… · CVSS 9.1 · CVE-2026-137584</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136489" />
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
   </entry>
 </feed>

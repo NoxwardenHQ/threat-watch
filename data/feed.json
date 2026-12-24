@@ -13,6 +13,72 @@
  ],
  "items": [
   {
+   "id": "urn:sha1:d7358e9bf155fe446b96cd70b9529511090bb681",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "title": "Six Apart Movable Type — OS Command Injection · CVE-2026-125615",
+   "content_text": "EXPLOITED · CISA KEV · Six Apart Movable Type — OS Command Injection · CVE-2026-125615",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:74e7501c614030d7fceffb565db8c1919e36eb46",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "title": "Six Apart Movable Type — Observable Discrepancy · CVE-2026-144980",
+   "content_text": "EXPLOITED · CISA KEV · Six Apart Movable Type — Observable Discrepancy · CVE-2026-144980",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:c9dfc1b585b6832fc4cd073cedfc16d935d370f2",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "title": "Quantum CatDV — Server Missing Authentication for Critical Function · CVE-2026-156441",
+   "content_text": "EXPLOITED · CISA KEV · Quantum CatDV — Server Missing Authentication for Critical Function · CVE-2026-156441",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:935a69dfc4e0119d7b3015f17f0828f4747441cf",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "title": "Quantum CatDV — Server Improper Neutralization of Special Elements used in an SQL Command ·…",
+   "content_text": "EXPLOITED · CISA KEV · Quantum CatDV — Server Improper Neutralization of Special Elements used in an SQL Command ·…",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:7b9036b76c273d4e68369cf4fc2fcac0a9a97c1a",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165833",
+   "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM… · CVSS 9.0 · CVE-2026-16995",
+   "content_text": "CRITICAL · ENISA EUVD · IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM… · CVSS 9.0 · CVE-2026-16995",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:e784ae3be52d1fbb5ea4609ce4d42b3d4b38d01a",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165822",
+   "title": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM… · CVSS 9.8 · CVE-2026-125351",
+   "content_text": "CRITICAL · ENISA EUVD · IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM… · CVSS 9.8 · CVE-2026-125351",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
    "id": "urn:sha1:d3cfc936a88f9817c26d6239e525e4a3ef105949",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
    "title": "ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442",
@@ -32,28 +98,6 @@
    "tags": [
     "EXPLOITED",
     "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:a70cd544ffc23bf76f27120f7b022d8a9a3d817c",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165096",
-   "title": "usmannasir cyberpanel — critical vulnerability · CVSS 9.4 · CVE-2026-157164",
-   "content_text": "CRITICAL · ENISA EUVD · usmannasir cyberpanel — critical vulnerability · CVSS 9.4 · CVE-2026-157164",
-   "date_published": "2026-12-22T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:fe31d376ecceaac1e5465775b78f88dc01f855e9",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165080",
-   "title": "kalcaddle — Kodbox before 1.71.04 contains an authentication bypass… · CVSS 9.3 · CVE-2026-158243",
-   "content_text": "CRITICAL · ENISA EUVD · kalcaddle — Kodbox before 1.71.04 contains an authentication bypass… · CVSS 9.3 · CVE-2026-158243",
-   "date_published": "2026-12-22T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
    ]
   },
   {
@@ -87,28 +131,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:e7a48647dbcafbc1f33bee2a7a2c4a1b3d8d48b3",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-   "title": "Mitel MiCollab — SQL Injection · CVE-2026-146857",
-   "content_text": "EXPLOITED · CISA KEV · Mitel MiCollab — SQL Injection · CVE-2026-146857",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:746469f0dc5e94e308815d4a846773a7520d8c98",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-   "title": "Mitel MiCollab — OS Command Injection · CVE-2026-146859",
-   "content_text": "EXPLOITED · CISA KEV · Mitel MiCollab — OS Command Injection · CVE-2026-146859",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
    ]
   },
   {
@@ -200,13 +222,13 @@
    ]
   },
   {
-   "id": "urn:sha1:afc7f8e89646d1a92a353bbc58abdd392a365c6a",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161400",
-   "title": "ggml-org — llama.cpp b12658 through b13638 contains an out-of-bounds read and… · CVSS 9.3 · CVE-2026-155920",
-   "content_text": "CRITICAL · ENISA EUVD · ggml-org — llama.cpp b12658 through b13638 contains an out-of-bounds read and… · CVSS 9.3 · CVE-2026-155920",
+   "id": "urn:sha1:b8c728e43dce526b36db4ed08bbaf1a04cf49918",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161181",
+   "title": "A command injection vulnerability in the Audio, Web, and Video Conferencing… · CVSS 7.2 · CVE-2026-146859",
+   "content_text": "EU · EXPLOITED · ENISA EUVD · A command injection vulnerability in the Audio, Web, and Video Conferencing… · CVSS 7.2 · CVE-2026-146859",
    "date_published": "2026-12-18T00:00:00Z",
    "tags": [
-    "CRITICAL",
+    "EU · EXPLOITED",
     "ENISA EUVD"
    ]
   },
@@ -219,28 +241,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:70c5a5cb3534f3ec04bc3a3c838db8857d0dc328",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-   "title": "Barracuda Networks Email Security Gateway (ESG) — OS Command Injection · CVE-2026-151754",
-   "content_text": "EXPLOITED · CISA KEV · Barracuda Networks Email Security Gateway (ESG) — OS Command Injection · CVE-2026-151754",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:9147f0d73e991c1fe0ff12c79695c0db4a5b0527",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-   "title": "Drupal Core — Missing Authorization · CVE-2026-154269",
-   "content_text": "EXPLOITED · CISA KEV · Drupal Core — Missing Authorization · CVE-2026-154269",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
    ]
   },
   {
@@ -274,28 +274,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:248e392c0204f1a42a552efab3b419a2f71e48de",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139782",
-   "title": "389 Directory Server — critical vulnerability · CVSS 9.8 · CVE-2026-115422",
-   "content_text": "CRITICAL · ENISA EUVD · 389 Directory Server — critical vulnerability · CVSS 9.8 · CVE-2026-115422",
-   "date_published": "2026-11-30T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:c814f59874ced486178d4d09535853d41b679dfa",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136489",
-   "title": "twentyhq — Twenty before 2.50.0 in multi-workspace mode contains an… · CVSS 9.1 · CVE-2026-137584",
-   "content_text": "CRITICAL · ENISA EUVD · twentyhq — Twenty before 2.50.0 in multi-workspace mode contains an… · CVSS 9.1 · CVE-2026-137584",
-   "date_published": "2026-11-26T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
    ]
   }
  ]
