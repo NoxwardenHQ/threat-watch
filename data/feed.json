@@ -57,28 +57,6 @@
    ]
   },
   {
-   "id": "urn:sha1:7b9036b76c273d4e68369cf4fc2fcac0a9a97c1a",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165833",
-   "title": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM… · CVSS 9.0 · CVE-2026-16995",
-   "content_text": "CRITICAL · ENISA EUVD · IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM… · CVSS 9.0 · CVE-2026-16995",
-   "date_published": "2026-12-23T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:e784ae3be52d1fbb5ea4609ce4d42b3d4b38d01a",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165822",
-   "title": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM… · CVSS 9.8 · CVE-2026-125351",
-   "content_text": "CRITICAL · ENISA EUVD · IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM… · CVSS 9.8 · CVE-2026-125351",
-   "date_published": "2026-12-23T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
    "id": "urn:sha1:d3cfc936a88f9817c26d6239e525e4a3ef105949",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
    "title": "ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442",
@@ -98,6 +76,17 @@
    "tags": [
     "EXPLOITED",
     "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:63a2231ec685259cc47ea649b06e3ef148276fe5",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-164999",
+   "title": "avitorio — Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site… · CVSS 9.3 · CVE-2026-158278",
+   "content_text": "CRITICAL · ENISA EUVD · avitorio — Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site… · CVSS 9.3 · CVE-2026-158278",
+   "date_published": "2026-12-22T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
    ]
   },
   {
@@ -233,6 +222,17 @@
    ]
   },
   {
+   "id": "urn:sha1:377441dfa3eea950403db2ea49f7bd45a7b53a4a",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160444",
+   "title": "DrayTek Vigor2960 1.5.1.6 — critical vulnerability · CVSS 9.4 · CVE-2026-155181",
+   "content_text": "CRITICAL · ENISA EUVD · DrayTek Vigor2960 1.5.1.6 — critical vulnerability · CVSS 9.4 · CVE-2026-155181",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
    "id": "urn:sha1:a56083a12391eb708222aa296624f52a60398a81",
    "url": "https://incidentdatabase.ai/cite/1908#8750",
    "title": "Italian judge censured for using AI to help write rulings",
@@ -241,6 +241,39 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
+   ]
+  },
+  {
+   "id": "urn:sha1:29ddfdd161fcbb6fe4b0563c9a40992af4f2e084",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160380",
+   "title": "kata-containers — Kata Containers is an open source implementation of… · CVSS 9.0 · CVE-2026-93417",
+   "content_text": "CRITICAL · ENISA EUVD · kata-containers — Kata Containers is an open source implementation of… · CVSS 9.0 · CVE-2026-93417",
+   "date_published": "2026-12-17T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:6d6bf47d2be0c412ee50c26a4f1019e0cad05b94",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56096",
+   "title": "Shenzhen Landray Software Co., Ltd. — Landray OA contains an unauthenticated… · CVSS 9.3 · CVE-2022-51036",
+   "content_text": "CRITICAL · ENISA EUVD · Shenzhen Landray Software Co., Ltd. — Landray OA contains an unauthenticated… · CVSS 9.3 · CVE-2022-51036",
+   "date_published": "2026-12-17T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:1153627902e048c66062c138e0d6d80f7146890a",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160024",
+   "title": "The Govee Home Android application (com.govee.home) through 7.6.21 embeds the… · CVSS 9.3 · CVE-2026-127225",
+   "content_text": "CRITICAL · ENISA EUVD · The Govee Home Android application (com.govee.home) through 7.6.21 embeds the… · CVSS 9.3 · CVE-2026-127225",
+   "date_published": "2026-12-17T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
    ]
   },
   {

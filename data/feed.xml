@@ -3,7 +3,7 @@
   <title>Noxwarden threat watch</title>
   <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
   <id>https://github.com/NoxwardenHQ/threat-watch</id>
-  <updated>2026-12-24T06:05:45Z</updated>
+  <updated>2026-12-25T06:08:36Z</updated>
   <link href="https://github.com/NoxwardenHQ/threat-watch" />
   <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
   <author>
@@ -47,24 +47,6 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
-    <id>urn:sha1:7b9036b76c273d4e68369cf4fc2fcac0a9a97c1a</id>
-    <title>IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM… · CVSS 9.0 · CVE-2026-16995</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165833" />
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:e784ae3be52d1fbb5ea4609ce4d42b3d4b38d01a</id>
-    <title>IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM… · CVSS 9.8 · CVE-2026-125351</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165822" />
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
     <id>urn:sha1:d3cfc936a88f9817c26d6239e525e4a3ef105949</id>
     <title>ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442" />
@@ -81,6 +63,15 @@
     <summary>EXPLOITED · CISA KEV</summary>
     <category term="EXPLOITED" />
     <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:63a2231ec685259cc47ea649b06e3ef148276fe5</id>
+    <title>avitorio — Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site… · CVSS 9.3 · CVE-2026-158278</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-164999" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
   </entry>
   <entry>
     <id>urn:sha1:fa52ef244d54114d48b0f96d6324331c9185c17f</id>
@@ -191,6 +182,15 @@
     <category term="ENISA EUVD" />
   </entry>
   <entry>
+    <id>urn:sha1:377441dfa3eea950403db2ea49f7bd45a7b53a4a</id>
+    <title>DrayTek Vigor2960 1.5.1.6 — critical vulnerability · CVSS 9.4 · CVE-2026-155181</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160444" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
     <id>urn:sha1:a56083a12391eb708222aa296624f52a60398a81</id>
     <title>Italian judge censured for using AI to help write rulings</title>
     <link href="https://incidentdatabase.ai/cite/1908#8750" />
@@ -198,6 +198,33 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:29ddfdd161fcbb6fe4b0563c9a40992af4f2e084</id>
+    <title>kata-containers — Kata Containers is an open source implementation of… · CVSS 9.0 · CVE-2026-93417</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160380" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:6d6bf47d2be0c412ee50c26a4f1019e0cad05b94</id>
+    <title>Shenzhen Landray Software Co., Ltd. — Landray OA contains an unauthenticated… · CVSS 9.3 · CVE-2022-51036</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56096" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:1153627902e048c66062c138e0d6d80f7146890a</id>
+    <title>The Govee Home Android application (com.govee.home) through 7.6.21 embeds the… · CVSS 9.3 · CVE-2026-127225</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160024" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
   </entry>
   <entry>
     <id>urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d</id>
