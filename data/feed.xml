@@ -3,7 +3,7 @@
   <title>Noxwarden threat watch</title>
   <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
   <id>https://github.com/NoxwardenHQ/threat-watch</id>
-  <updated>2026-12-27T05:58:04Z</updated>
+  <updated>2026-12-28T06:18:15Z</updated>
   <link href="https://github.com/NoxwardenHQ/threat-watch" />
   <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
   <author>
@@ -11,31 +11,103 @@
     <uri>https://noxwarden.com</uri>
   </author>
   <entry>
-    <id>urn:sha1:9bea73edee616246c4f3e6225582c6c0517fee54</id>
-    <title>OpenSignLabs — OpenSign through 3.3.3 contains an authentication bypass… · CVSS 9.3 · CVE-2026-160414</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167623" />
-    <updated>2026-12-26T00:00:00Z</updated>
+    <id>urn:sha1:4befaf631fcb63ae878edbf117e0e154001ae085</id>
+    <title>LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution… · CVSS 9.3 · CVE-2026-160697</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168552" />
+    <updated>2026-12-28T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:043b8a96c55a9cfbac3a29e0836912983596593b</id>
-    <title>Volumio before 4.264 contains an OS command injection vulnerability that… · CVSS 9.3 · CVE-2026-160415</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167622" />
-    <updated>2026-12-26T00:00:00Z</updated>
+    <id>urn:sha1:89a95440d629a147812f094cfd569295c2840f20</id>
+    <title>Path traversal: '/absolute/pathname/here' and Improper neutralization of… · CVSS 9.3 · CVE-2026-157206</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168548" />
+    <updated>2026-12-28T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:d8bc68727fbeb1d5446ff47ae6c02fb1918d7124</id>
-    <title>robrichards — xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an… · CVSS 9.1 · CVE-2026-160417</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167620" />
-    <updated>2026-12-26T00:00:00Z</updated>
+    <id>urn:sha1:83c38f2ae3d079349cf2393ef2ff86a974060e2f</id>
+    <title>ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an… · CVSS 9.1 · CVE-2026-160694</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168534" />
+    <updated>2026-12-28T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:2447c0ee062a15fae53f19ca4d1d50e8833c5d8c</id>
+    <title>Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow… · CVSS 9.0 · CVE-2026-160692</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168530" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:6cae121ff9ecba6207975e357079258b3b36a9bd</id>
+    <title>TRENDnet TEW-632BRP 1.10B32 — critical vulnerability · CVSS 10.0 · CVE-2026-160487</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168452" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:101482cd2b5334f2d380649cf32c9edbb083b232</id>
+    <title>Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity</title>
+    <link href="https://incidentdatabase.ai/cite/1916#8807" />
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:0497c0b2b5d27adf7da42bb17659a20cca202b66</id>
+    <title>Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking…</title>
+    <link href="https://incidentdatabase.ai/cite/1918#8823" />
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:cba78a0cce0baef0d9a365148109e4afb36a9393</id>
+    <title>New Records Reveal Problems with Medicare’s AI Prior Authorization Experiment</title>
+    <link href="https://incidentdatabase.ai/cite/1911#8771" />
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:909cebfc6927e919cc8415984085b09d109bbcbd</id>
+    <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and…</title>
+    <link href="https://incidentdatabase.ai/cite/1912#8776" />
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:6eeec498816fe8830587585a712b4a17ed6e967c</id>
+    <title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
+    <link href="https://incidentdatabase.ai/cite/1913#8785" />
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:4966f8843d05f1011ee13df04fd3c689514510bd</id>
+    <title>Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack</title>
+    <link href="https://incidentdatabase.ai/cite/1914#8798" />
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
   </entry>
   <entry>
     <id>urn:sha1:d7358e9bf155fe446b96cd70b9529511090bb681</id>
@@ -92,37 +164,10 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
-    <id>urn:sha1:8616d5ee062c8a7dd9f4a55f825258dc4d8b192b</id>
-    <title>Proxmox Server Solutions GmbH — Proxmox VE spiceterm before 3.4.3 contains an… · CVSS 9.4 · CVE-2026-157312</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-164548" />
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
     <id>urn:sha1:fa52ef244d54114d48b0f96d6324331c9185c17f</id>
     <title>TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs</title>
     <link href="https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/" />
     <updated>2026-12-21T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:e9c4692979ef1abc273240db1b920ac8a3301235</id>
-    <title>CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms</title>
-    <link href="https://incidentdatabase.ai/cite/1909#8752" />
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:591085b00e825fbabc7ac6925b99729a600c3a2f</id>
-    <title>OpenAI agents went the long way round for UN data</title>
-    <link href="https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452" />
-    <updated>2026-12-19T00:00:00Z</updated>
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
@@ -206,51 +251,6 @@
     <updated>2026-12-18T00:00:00Z</updated>
     <summary>EU · EXPLOITED · ENISA EUVD</summary>
     <category term="EU · EXPLOITED" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:a56083a12391eb708222aa296624f52a60398a81</id>
-    <title>Italian judge censured for using AI to help write rulings</title>
-    <link href="https://incidentdatabase.ai/cite/1908#8750" />
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d</id>
-    <title>AI targeting by Russian drones puts Ukrainians in greater peril, experts warn</title>
-    <link href="https://incidentdatabase.ai/cite/1907#8736" />
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:50f94c3626276985a0c1613f8214326d9be2ba0a</id>
-    <title>Three detained over fire department hack to solicit funeral clients</title>
-    <link href="https://incidentdatabase.ai/cite/1903#8716" />
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:d6cab3d0dd6febc70b472a7668defe847e2d51cc</id>
-    <title>How Hackers Are Stealing Your Deepest Secrets</title>
-    <link href="https://incidentdatabase.ai/cite/1904#8717" />
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:d71cbd135688dae54bd10062d505bcc4fb413fd3</id>
-    <title>GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6 — critical… · CVSS 10.0 · CVE-2023-7028</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2023-59219" />
-    <updated>2024-01-12T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
 </feed>

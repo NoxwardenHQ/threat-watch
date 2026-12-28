@@ -13,36 +13,124 @@
  ],
  "items": [
   {
-   "id": "urn:sha1:9bea73edee616246c4f3e6225582c6c0517fee54",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167623",
-   "title": "OpenSignLabs — OpenSign through 3.3.3 contains an authentication bypass… · CVSS 9.3 · CVE-2026-160414",
-   "content_text": "CRITICAL · ENISA EUVD · OpenSignLabs — OpenSign through 3.3.3 contains an authentication bypass… · CVSS 9.3 · CVE-2026-160414",
-   "date_published": "2026-12-26T00:00:00Z",
+   "id": "urn:sha1:4befaf631fcb63ae878edbf117e0e154001ae085",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168552",
+   "title": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution… · CVSS 9.3 · CVE-2026-160697",
+   "content_text": "CRITICAL · ENISA EUVD · LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution… · CVSS 9.3 · CVE-2026-160697",
+   "date_published": "2026-12-28T00:00:00Z",
    "tags": [
     "CRITICAL",
     "ENISA EUVD"
    ]
   },
   {
-   "id": "urn:sha1:043b8a96c55a9cfbac3a29e0836912983596593b",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167622",
-   "title": "Volumio before 4.264 contains an OS command injection vulnerability that… · CVSS 9.3 · CVE-2026-160415",
-   "content_text": "CRITICAL · ENISA EUVD · Volumio before 4.264 contains an OS command injection vulnerability that… · CVSS 9.3 · CVE-2026-160415",
-   "date_published": "2026-12-26T00:00:00Z",
+   "id": "urn:sha1:89a95440d629a147812f094cfd569295c2840f20",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168548",
+   "title": "Path traversal: '/absolute/pathname/here' and Improper neutralization of… · CVSS 9.3 · CVE-2026-157206",
+   "content_text": "CRITICAL · ENISA EUVD · Path traversal: '/absolute/pathname/here' and Improper neutralization of… · CVSS 9.3 · CVE-2026-157206",
+   "date_published": "2026-12-28T00:00:00Z",
    "tags": [
     "CRITICAL",
     "ENISA EUVD"
    ]
   },
   {
-   "id": "urn:sha1:d8bc68727fbeb1d5446ff47ae6c02fb1918d7124",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167620",
-   "title": "robrichards — xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an… · CVSS 9.1 · CVE-2026-160417",
-   "content_text": "CRITICAL · ENISA EUVD · robrichards — xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an… · CVSS 9.1 · CVE-2026-160417",
-   "date_published": "2026-12-26T00:00:00Z",
+   "id": "urn:sha1:83c38f2ae3d079349cf2393ef2ff86a974060e2f",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168534",
+   "title": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an… · CVSS 9.1 · CVE-2026-160694",
+   "content_text": "CRITICAL · ENISA EUVD · ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an… · CVSS 9.1 · CVE-2026-160694",
+   "date_published": "2026-12-28T00:00:00Z",
    "tags": [
     "CRITICAL",
     "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:2447c0ee062a15fae53f19ca4d1d50e8833c5d8c",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168530",
+   "title": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow… · CVSS 9.0 · CVE-2026-160692",
+   "content_text": "CRITICAL · ENISA EUVD · Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow… · CVSS 9.0 · CVE-2026-160692",
+   "date_published": "2026-12-28T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:6cae121ff9ecba6207975e357079258b3b36a9bd",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168452",
+   "title": "TRENDnet TEW-632BRP 1.10B32 — critical vulnerability · CVSS 10.0 · CVE-2026-160487",
+   "content_text": "CRITICAL · ENISA EUVD · TRENDnet TEW-632BRP 1.10B32 — critical vulnerability · CVSS 10.0 · CVE-2026-160487",
+   "date_published": "2026-12-28T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:101482cd2b5334f2d380649cf32c9edbb083b232",
+   "url": "https://incidentdatabase.ai/cite/1916#8807",
+   "title": "Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity",
+   "content_text": "AI INCIDENT · AI Incident Database · Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity",
+   "date_published": "2026-12-27T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
+   ]
+  },
+  {
+   "id": "urn:sha1:0497c0b2b5d27adf7da42bb17659a20cca202b66",
+   "url": "https://incidentdatabase.ai/cite/1918#8823",
+   "title": "Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking…",
+   "content_text": "AI INCIDENT · AI Incident Database · Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking…",
+   "date_published": "2026-12-27T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
+   ]
+  },
+  {
+   "id": "urn:sha1:cba78a0cce0baef0d9a365148109e4afb36a9393",
+   "url": "https://incidentdatabase.ai/cite/1911#8771",
+   "title": "New Records Reveal Problems with Medicare’s AI Prior Authorization Experiment",
+   "content_text": "AI INCIDENT · AI Incident Database · New Records Reveal Problems with Medicare’s AI Prior Authorization Experiment",
+   "date_published": "2026-12-26T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
+   ]
+  },
+  {
+   "id": "urn:sha1:909cebfc6927e919cc8415984085b09d109bbcbd",
+   "url": "https://incidentdatabase.ai/cite/1912#8776",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and…",
+   "content_text": "AI INCIDENT · AI Incident Database · Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and…",
+   "date_published": "2026-12-26T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
+   ]
+  },
+  {
+   "id": "urn:sha1:6eeec498816fe8830587585a712b4a17ed6e967c",
+   "url": "https://incidentdatabase.ai/cite/1913#8785",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "content_text": "AI INCIDENT · AI Incident Database · Behind the prompts: What agentic attackers’ own conversations reveal",
+   "date_published": "2026-12-26T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
+   ]
+  },
+  {
+   "id": "urn:sha1:4966f8843d05f1011ee13df04fd3c689514510bd",
+   "url": "https://incidentdatabase.ai/cite/1914#8798",
+   "title": "Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack",
+   "content_text": "AI INCIDENT · AI Incident Database · Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack",
+   "date_published": "2026-12-26T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
    ]
   },
   {
@@ -112,44 +200,11 @@
    ]
   },
   {
-   "id": "urn:sha1:8616d5ee062c8a7dd9f4a55f825258dc4d8b192b",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-164548",
-   "title": "Proxmox Server Solutions GmbH — Proxmox VE spiceterm before 3.4.3 contains an… · CVSS 9.4 · CVE-2026-157312",
-   "content_text": "CRITICAL · ENISA EUVD · Proxmox Server Solutions GmbH — Proxmox VE spiceterm before 3.4.3 contains an… · CVSS 9.4 · CVE-2026-157312",
-   "date_published": "2026-12-22T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
    "id": "urn:sha1:fa52ef244d54114d48b0f96d6324331c9185c17f",
    "url": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
    "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
    "content_text": "AI INCIDENT · AI Incident Database · TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
    "date_published": "2026-12-21T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:e9c4692979ef1abc273240db1b920ac8a3301235",
-   "url": "https://incidentdatabase.ai/cite/1909#8752",
-   "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
-   "content_text": "AI INCIDENT · AI Incident Database · CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
-   "date_published": "2026-12-19T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:591085b00e825fbabc7ac6925b99729a600c3a2f",
-   "url": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
-   "title": "OpenAI agents went the long way round for UN data",
-   "content_text": "AI INCIDENT · AI Incident Database · OpenAI agents went the long way round for UN data",
-   "date_published": "2026-12-19T00:00:00Z",
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
@@ -251,61 +306,6 @@
    "date_published": "2026-12-18T00:00:00Z",
    "tags": [
     "EU · EXPLOITED",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:a56083a12391eb708222aa296624f52a60398a81",
-   "url": "https://incidentdatabase.ai/cite/1908#8750",
-   "title": "Italian judge censured for using AI to help write rulings",
-   "content_text": "AI INCIDENT · AI Incident Database · Italian judge censured for using AI to help write rulings",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:175b281d06dd67e068ec8385f00fe77fba73759d",
-   "url": "https://incidentdatabase.ai/cite/1907#8736",
-   "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
-   "content_text": "AI INCIDENT · AI Incident Database · AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:50f94c3626276985a0c1613f8214326d9be2ba0a",
-   "url": "https://incidentdatabase.ai/cite/1903#8716",
-   "title": "Three detained over fire department hack to solicit funeral clients",
-   "content_text": "AI INCIDENT · AI Incident Database · Three detained over fire department hack to solicit funeral clients",
-   "date_published": "2026-12-16T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:d6cab3d0dd6febc70b472a7668defe847e2d51cc",
-   "url": "https://incidentdatabase.ai/cite/1904#8717",
-   "title": "How Hackers Are Stealing Your Deepest Secrets",
-   "content_text": "AI INCIDENT · AI Incident Database · How Hackers Are Stealing Your Deepest Secrets",
-   "date_published": "2026-12-16T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:d71cbd135688dae54bd10062d505bcc4fb413fd3",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2023-59219",
-   "title": "GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6 — critical… · CVSS 10.0 · CVE-2023-7028",
-   "content_text": "CRITICAL · ENISA EUVD · GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6 — critical… · CVSS 10.0 · CVE-2023-7028",
-   "date_published": "2024-01-12T00:00:00Z",
-   "tags": [
-    "CRITICAL",
     "ENISA EUVD"
    ]
   }
