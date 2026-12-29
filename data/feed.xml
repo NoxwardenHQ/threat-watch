@@ -3,7 +3,7 @@
   <title>Noxwarden threat watch</title>
   <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
   <id>https://github.com/NoxwardenHQ/threat-watch</id>
-  <updated>2026-12-28T06:18:15Z</updated>
+  <updated>2026-12-29T06:42:01Z</updated>
   <link href="https://github.com/NoxwardenHQ/threat-watch" />
   <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
   <author>
@@ -11,45 +11,54 @@
     <uri>https://noxwarden.com</uri>
   </author>
   <entry>
-    <id>urn:sha1:4befaf631fcb63ae878edbf117e0e154001ae085</id>
-    <title>LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution… · CVSS 9.3 · CVE-2026-160697</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168552" />
+    <id>urn:sha1:69b2218fca70b19cff6f6cfd80e71bc68d242682</id>
+    <title>Six Apart Movable Type — Code Injection · CVE-2026-139968</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:b83842c298fc7781b5d1ae70bc8176f253923ac9</id>
+    <title>SonicWall SMA1000 Appliances — Authentication Bypass Using an Alternate Path or Channel ·…</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152654" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:7a4cb21a692b899b62c3d44cd023ab4c6a9e42b4</id>
+    <title>Rocket Software Rocket Terminal Emulator — Missing Authentication for Critical Function ·…</title>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155261" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>EXPLOITED · CISA KEV</summary>
+    <category term="EXPLOITED" />
+    <category term="CISA KEV" />
+  </entry>
+  <entry>
+    <id>urn:sha1:2dd843b94d2feae76c2ca0f4c5957fa9ed56efd3</id>
+    <title>PaperCut MF/NG determines a user's access rights from a normalized form of… · CVSS 9.2 · CVE-2026-160620</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169243" />
     <updated>2026-12-28T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:89a95440d629a147812f094cfd569295c2840f20</id>
-    <title>Path traversal: '/absolute/pathname/here' and Improper neutralization of… · CVSS 9.3 · CVE-2026-157206</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168548" />
+    <id>urn:sha1:079f5a2104ec129ad5647936a8058bc8f038c032</id>
+    <title>Under some circumstances, a PaperCut MF device integration will deserialize… · CVSS 9.2 · CVE-2026-160619</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169242" />
     <updated>2026-12-28T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:83c38f2ae3d079349cf2393ef2ff86a974060e2f</id>
-    <title>ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an… · CVSS 9.1 · CVE-2026-160694</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168534" />
-    <updated>2026-12-28T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:2447c0ee062a15fae53f19ca4d1d50e8833c5d8c</id>
-    <title>Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow… · CVSS 9.0 · CVE-2026-160692</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168530" />
-    <updated>2026-12-28T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:6cae121ff9ecba6207975e357079258b3b36a9bd</id>
-    <title>TRENDnet TEW-632BRP 1.10B32 — critical vulnerability · CVSS 10.0 · CVE-2026-160487</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-168452" />
+    <id>urn:sha1:2d45d61c0f8385d3fb0ad125cb441b421192e79c</id>
+    <title>nu.validator — The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents… · CVSS 9.8 · CVE-2026-161211</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169040" />
     <updated>2026-12-28T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
@@ -72,6 +81,15 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:dc04181d74d22476b2590fd734a69bcad4870467</id>
+    <title>Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job… · CVSS 9.2 · CVE-2026-156691</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167580" />
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
   </entry>
   <entry>
     <id>urn:sha1:cba78a0cce0baef0d9a365148109e4afb36a9393</id>
@@ -108,6 +126,15 @@
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
     <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:cad29a6a7a7e14a0cb31d753f0a0343bb6ca6c4a</id>
+    <title>Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an… · CVSS 9.9 · CVE-2026-159194</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-166430" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
   </entry>
   <entry>
     <id>urn:sha1:d7358e9bf155fe446b96cd70b9529511090bb681</id>
@@ -173,33 +200,6 @@
     <category term="AI Incident Database" />
   </entry>
   <entry>
-    <id>urn:sha1:7c7a1bb22af2a42b2e6c969d4433d20c8e7beb9e</id>
-    <title>Mitel MiCollab and MiVoice — Unrestricted Upload of File with Dangerous Type · CVE-2026-146868</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868" />
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>EXPLOITED · CISA KEV</summary>
-    <category term="EXPLOITED" />
-    <category term="CISA KEV" />
-  </entry>
-  <entry>
-    <id>urn:sha1:829fdade57b71f809786c1b9453227b8b9a65fab</id>
-    <title>Mitel MiCollab — Use of Hard-coded Credentials · CVE-2026-146879</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879" />
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>EXPLOITED · CISA KEV</summary>
-    <category term="EXPLOITED" />
-    <category term="CISA KEV" />
-  </entry>
-  <entry>
-    <id>urn:sha1:2e697c0768a0c1299adea0727884983764af8cd0</id>
-    <title>Mitel MiCollab — OS Command Injection · CVE-2026-146888</title>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146888" />
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>EXPLOITED · CISA KEV</summary>
-    <category term="EXPLOITED" />
-    <category term="CISA KEV" />
-  </entry>
-  <entry>
     <id>urn:sha1:a03780e233425f03917809ef51f8a4990f76a28e</id>
     <title>Acronis Backup — Improper Authorization · CVE-2026-152070</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070" />
@@ -243,14 +243,5 @@
     <summary>EXPLOITED · CISA KEV</summary>
     <category term="EXPLOITED" />
     <category term="CISA KEV" />
-  </entry>
-  <entry>
-    <id>urn:sha1:b8c728e43dce526b36db4ed08bbaf1a04cf49918</id>
-    <title>A command injection vulnerability in the Audio, Web, and Video Conferencing… · CVSS 7.2 · CVE-2026-146859</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161181" />
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>EU · EXPLOITED · ENISA EUVD</summary>
-    <category term="EU · EXPLOITED" />
-    <category term="ENISA EUVD" />
   </entry>
 </feed>
