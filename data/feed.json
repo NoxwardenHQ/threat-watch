@@ -13,6 +13,50 @@
  ],
  "items": [
   {
+   "id": "urn:sha1:2588f518410a232e8221d3c6dc33e4132d24d7e2",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "title": "GLPI Project / Teclib GLPI — Files or Directories Accessible to External Parties · CVE-2020-15175",
+   "content_text": "EXPLOITED · CISA KEV · GLPI Project / Teclib GLPI — Files or Directories Accessible to External Parties · CVE-2020-15175",
+   "date_published": "2026-12-29T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:ddea6c3f7224254726843a6d3c84330d5cde5dd9",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "title": "CAREL boss Supervisors — Use of Weak Credentials · CVE-2026-149358",
+   "content_text": "EXPLOITED · CISA KEV · CAREL boss Supervisors — Use of Weak Credentials · CVE-2026-149358",
+   "date_published": "2026-12-29T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:cdef4fa7f4652382a7e3d64f5e55c283d37207ab",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "title": "Validator Nu.Validator — Improper Control of Generation of Code · CVE-2026-161211",
+   "content_text": "EXPLOITED · CISA KEV · Validator Nu.Validator — Improper Control of Generation of Code · CVE-2026-161211",
+   "date_published": "2026-12-29T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:96340e5814b2b5af5659c9c66e3ca417acf36348",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "title": "pluginsGLPI GenericObject — Improper Control of Generation of Code · CVE-2026-52728",
+   "content_text": "EXPLOITED · CISA KEV · pluginsGLPI GenericObject — Improper Control of Generation of Code · CVE-2026-52728",
+   "date_published": "2026-12-29T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
    "id": "urn:sha1:69b2218fca70b19cff6f6cfd80e71bc68d242682",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
    "title": "Six Apart Movable Type — Code Injection · CVE-2026-139968",
@@ -46,36 +90,14 @@
    ]
   },
   {
-   "id": "urn:sha1:2dd843b94d2feae76c2ca0f4c5957fa9ed56efd3",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169243",
-   "title": "PaperCut MF/NG determines a user's access rights from a normalized form of… · CVSS 9.2 · CVE-2026-160620",
-   "content_text": "CRITICAL · ENISA EUVD · PaperCut MF/NG determines a user's access rights from a normalized form of… · CVSS 9.2 · CVE-2026-160620",
+   "id": "urn:sha1:c773bd05834a4e017928d365ec3053aa83d75680",
+   "url": "https://incidentdatabase.ai/cite/1921#8842",
+   "title": "Allstate says virtually all company systems now working, over a week after tech outage",
+   "content_text": "AI INCIDENT · AI Incident Database · Allstate says virtually all company systems now working, over a week after tech outage",
    "date_published": "2026-12-28T00:00:00Z",
    "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:079f5a2104ec129ad5647936a8058bc8f038c032",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169242",
-   "title": "Under some circumstances, a PaperCut MF device integration will deserialize… · CVSS 9.2 · CVE-2026-160619",
-   "content_text": "CRITICAL · ENISA EUVD · Under some circumstances, a PaperCut MF device integration will deserialize… · CVSS 9.2 · CVE-2026-160619",
-   "date_published": "2026-12-28T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:2d45d61c0f8385d3fb0ad125cb441b421192e79c",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169040",
-   "title": "nu.validator — The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents… · CVSS 9.8 · CVE-2026-161211",
-   "content_text": "CRITICAL · ENISA EUVD · nu.validator — The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents… · CVSS 9.8 · CVE-2026-161211",
-   "date_published": "2026-12-28T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
+    "AI INCIDENT",
+    "AI Incident Database"
    ]
   },
   {
@@ -98,17 +120,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:dc04181d74d22476b2590fd734a69bcad4870467",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167580",
-   "title": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job… · CVSS 9.2 · CVE-2026-156691",
-   "content_text": "CRITICAL · ENISA EUVD · Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job… · CVSS 9.2 · CVE-2026-156691",
-   "date_published": "2026-12-26T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
    ]
   },
   {
@@ -153,17 +164,6 @@
    "tags": [
     "AI INCIDENT",
     "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:cad29a6a7a7e14a0cb31d753f0a0343bb6ca6c4a",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-166430",
-   "title": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an… · CVSS 9.9 · CVE-2026-159194",
-   "content_text": "CRITICAL · ENISA EUVD · Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an… · CVSS 9.9 · CVE-2026-159194",
-   "date_published": "2026-12-24T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
    ]
   },
   {
@@ -233,61 +233,6 @@
    ]
   },
   {
-   "id": "urn:sha1:fa52ef244d54114d48b0f96d6324331c9185c17f",
-   "url": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
-   "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
-   "content_text": "AI INCIDENT · AI Incident Database · TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
-   "date_published": "2026-12-21T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:a03780e233425f03917809ef51f8a4990f76a28e",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-   "title": "Acronis Backup — Improper Authorization · CVE-2026-152070",
-   "content_text": "EXPLOITED · CISA KEV · Acronis Backup — Improper Authorization · CVE-2026-152070",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:1abb58d726360589e79b94e41c094799ca2c9934",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-   "title": "Acronis Backup — OS Command Injection · CVE-2026-152079",
-   "content_text": "EXPLOITED · CISA KEV · Acronis Backup — OS Command Injection · CVE-2026-152079",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:a8fa579b170711b33e2bb396948f5cef8a585be9",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-   "title": "Mitel MiCollab — Initialization of a Resource with an Insecure Default · CVE-2026-155111",
-   "content_text": "EXPLOITED · CISA KEV · Mitel MiCollab — Initialization of a Resource with an Insecure Default · CVE-2026-155111",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:922ac5839fb23548d260e8974a03c7722778aeca",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-   "title": "Mitel MiCollab — OS Command Injection · CVE-2026-155112",
-   "content_text": "EXPLOITED · CISA KEV · Mitel MiCollab — OS Command Injection · CVE-2026-155112",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
    "id": "urn:sha1:c497b25c8b504aa064808dd479854099e3b46864",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
    "title": "Mitel MiCollab — Untrusted Search Path · CVE-2026-155117",
@@ -296,6 +241,61 @@
    "tags": [
     "EXPLOITED",
     "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:17216519b8505e7ebc98d3bae2a99e299c504479",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-67867",
+   "title": "NousResearch — Hermes Agent 0.18.2 prior to 0.19.0 contains a supply chain… · CVSS 9.0 · CVE-2026-82021",
+   "content_text": "CRITICAL · ENISA EUVD · NousResearch — Hermes Agent 0.18.2 prior to 0.19.0 contains a supply chain… · CVSS 9.0 · CVE-2026-82021",
+   "date_published": "2026-08-28T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:3df4981a852bbab86d45138b95cd11eee2924e4c",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-64955",
+   "title": "rConfig Core 8.0.0 before 8.2.10 contains an authentication bypass… · CVSS 9.3 · CVE-2026-77915",
+   "content_text": "CRITICAL · ENISA EUVD · rConfig Core 8.0.0 before 8.2.10 contains an authentication bypass… · CVSS 9.3 · CVE-2026-77915",
+   "date_published": "2026-08-24T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:30ced5a7cdee35322095942a9b5772a44cfb7781",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-58810",
+   "title": "Laravel Socialite's Facebook provider contains an authentication bypass… · CVSS 9.2 · CVE-2026-73683",
+   "content_text": "CRITICAL · ENISA EUVD · Laravel Socialite's Facebook provider contains an authentication bypass… · CVSS 9.2 · CVE-2026-73683",
+   "date_published": "2026-08-14T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:60a0925eb30edc450343d0bb3eee36064506e51a",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-58478",
+   "title": "Fosowl — AgenticSeek (commit fc242c7) contains an unauthenticated remote code… · CVSS 9.3 · CVE-2026-72776",
+   "content_text": "CRITICAL · ENISA EUVD · Fosowl — AgenticSeek (commit fc242c7) contains an unauthenticated remote code… · CVSS 9.3 · CVE-2026-72776",
+   "date_published": "2026-08-13T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:ddc8dfbabed737dec61fa631aae97cd6d1184a9b",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-57638",
+   "title": "wolfsoftwaresystemsltd — WolfStack before 25.9.2 contains a hard-coded… · CVSS 9.3 · CVE-2026-73519",
+   "content_text": "CRITICAL · ENISA EUVD · wolfsoftwaresystemsltd — WolfStack before 25.9.2 contains a hard-coded… · CVSS 9.3 · CVE-2026-73519",
+   "date_published": "2026-08-12T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
    ]
   }
  ]
