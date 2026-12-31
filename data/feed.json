@@ -13,6 +13,116 @@
  ],
  "items": [
   {
+   "id": "urn:sha1:ef8ca3b147369c88afbffcba5d19d44b27bc28c4",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-171485",
+   "title": "Yuzu tech — Kroki Server before 0.37.1 has an unauthenticated remote command… · CVSS 9.8 · CVE-2026-162920",
+   "content_text": "CRITICAL · ENISA EUVD · Yuzu tech — Kroki Server before 0.37.1 has an unauthenticated remote command… · CVSS 9.8 · CVE-2026-162920",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:62a13b30d1144cf5ada3ecbd28ea1037a586a3d2",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-171476",
+   "title": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support… · CVSS 9.2 · CVE-2026-162918",
+   "content_text": "CRITICAL · ENISA EUVD · OpenSID before 2607.0.1 exposes the PlaywrightController test-support… · CVSS 9.2 · CVE-2026-162918",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:3f955b0855835f36e58edf606f327c079b132c06",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+   "title": "Trellix HX Console — Authentication Bypass by Spoofing · CVE-2026-107101",
+   "content_text": "EXPLOITED · CISA KEV · Trellix HX Console — Authentication Bypass by Spoofing · CVE-2026-107101",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:d8f451039e9d126af350e8b20efc29f9cfcc7e0c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "title": "Trellix HX Console — Authentication Bypass Using an Alternate Path or Channel · CVE-2026-107105",
+   "content_text": "EXPLOITED · CISA KEV · Trellix HX Console — Authentication Bypass Using an Alternate Path or Channel · CVE-2026-107105",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:f172493e0d8841de52885017db5e8a77df8528c5",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "title": "Trellix HX Console — Server-Side Request Forgery · CVE-2026-13403",
+   "content_text": "EXPLOITED · CISA KEV · Trellix HX Console — Server-Side Request Forgery · CVE-2026-13403",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:c61f3846f65422026481fec708f73fe885978eb2",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "title": "Broadcom VMware vCenter — OS Command Injection · CVE-2026-149566",
+   "content_text": "EXPLOITED · CISA KEV · Broadcom VMware vCenter — OS Command Injection · CVE-2026-149566",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:0dc9f797f0735abf6f5f94b82a60496be8cb4758",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "title": "PaperCut NG/MF — Insufficient Granularity of Access Control · CVE-2026-160616",
+   "content_text": "EXPLOITED · CISA KEV · PaperCut NG/MF — Insufficient Granularity of Access Control · CVE-2026-160616",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:9efae35ba348526dc6be99ea1d35793bb0f49152",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "title": "PaperCut NG/MF — MF External Control of File Name or Path · CVE-2026-160618",
+   "content_text": "EXPLOITED · CISA KEV · PaperCut NG/MF — MF External Control of File Name or Path · CVE-2026-160618",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:f1906ca131657f1ec4b2b5b915be7357ce8c65e9",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "title": "PaperCut MF — Deserialization of Untrusted Data · CVE-2026-160619",
+   "content_text": "EXPLOITED · CISA KEV · PaperCut MF — Deserialization of Untrusted Data · CVE-2026-160619",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:056e0d56863038f46e247771fed810684e12e65e",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "title": "PaperCut NG/MF — Weak Authentication · CVE-2026-94182",
+   "content_text": "EXPLOITED · CISA KEV · PaperCut NG/MF — Weak Authentication · CVE-2026-94182",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
    "id": "urn:sha1:2588f518410a232e8221d3c6dc33e4132d24d7e2",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
    "title": "GLPI Project / Teclib GLPI — Files or Directories Accessible to External Parties · CVE-2020-15175",
@@ -57,14 +167,14 @@
    ]
   },
   {
-   "id": "urn:sha1:69b2218fca70b19cff6f6cfd80e71bc68d242682",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-   "title": "Six Apart Movable Type — Code Injection · CVE-2026-139968",
-   "content_text": "EXPLOITED · CISA KEV · Six Apart Movable Type — Code Injection · CVE-2026-139968",
-   "date_published": "2026-12-28T00:00:00Z",
+   "id": "urn:sha1:bec2ab77e087e1c774a1fc219880975be27e5f9e",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-170176",
+   "title": "TP-Link Systems Inc. — The Omada Controller contains an arbitrary code… · CVSS 9.3 · CVE-2026-126502",
+   "content_text": "CRITICAL · ENISA EUVD · TP-Link Systems Inc. — The Omada Controller contains an arbitrary code… · CVSS 9.3 · CVE-2026-126502",
+   "date_published": "2026-12-29T00:00:00Z",
    "tags": [
-    "EXPLOITED",
-    "CISA KEV"
+    "CRITICAL",
+    "ENISA EUVD"
    ]
   },
   {
@@ -167,134 +277,13 @@
    ]
   },
   {
-   "id": "urn:sha1:d7358e9bf155fe446b96cd70b9529511090bb681",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-   "title": "Six Apart Movable Type — OS Command Injection · CVE-2026-125615",
-   "content_text": "EXPLOITED · CISA KEV · Six Apart Movable Type — OS Command Injection · CVE-2026-125615",
-   "date_published": "2026-12-23T00:00:00Z",
+   "id": "urn:sha1:086975e5b4ca5f41d94003e316b92f19375f344c",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158386",
+   "title": "In the Linux kernel, the following vulnerability has been resolved: tls: set… · CVSS 7.8 · CVE-2026-145930",
+   "content_text": "EU · EXPLOITED · ENISA EUVD · In the Linux kernel, the following vulnerability has been resolved: tls: set… · CVSS 7.8 · CVE-2026-145930",
+   "date_published": "2026-12-16T00:00:00Z",
    "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:74e7501c614030d7fceffb565db8c1919e36eb46",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-   "title": "Six Apart Movable Type — Observable Discrepancy · CVE-2026-144980",
-   "content_text": "EXPLOITED · CISA KEV · Six Apart Movable Type — Observable Discrepancy · CVE-2026-144980",
-   "date_published": "2026-12-23T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:c9dfc1b585b6832fc4cd073cedfc16d935d370f2",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-   "title": "Quantum CatDV — Server Missing Authentication for Critical Function · CVE-2026-156441",
-   "content_text": "EXPLOITED · CISA KEV · Quantum CatDV — Server Missing Authentication for Critical Function · CVE-2026-156441",
-   "date_published": "2026-12-23T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:935a69dfc4e0119d7b3015f17f0828f4747441cf",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-   "title": "Quantum CatDV — Server Improper Neutralization of Special Elements used in an SQL Command ·…",
-   "content_text": "EXPLOITED · CISA KEV · Quantum CatDV — Server Improper Neutralization of Special Elements used in an SQL Command ·…",
-   "date_published": "2026-12-23T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:d3cfc936a88f9817c26d6239e525e4a3ef105949",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-   "title": "ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442",
-   "content_text": "EXPLOITED · CISA KEV · ServiceNow AI Platform — Unsafe Reflection · CVE-2026-138442",
-   "date_published": "2026-12-22T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:aa7ce6819e9e6cedc850251619bde8a37dace5be",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-   "title": "Apple iOS and iPadOS — SQL Injection · CVE-2026-145459",
-   "content_text": "EXPLOITED · CISA KEV · Apple iOS and iPadOS — SQL Injection · CVE-2026-145459",
-   "date_published": "2026-12-22T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:c497b25c8b504aa064808dd479854099e3b46864",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-   "title": "Mitel MiCollab — Untrusted Search Path · CVE-2026-155117",
-   "content_text": "EXPLOITED · CISA KEV · Mitel MiCollab — Untrusted Search Path · CVE-2026-155117",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:17216519b8505e7ebc98d3bae2a99e299c504479",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-67867",
-   "title": "NousResearch — Hermes Agent 0.18.2 prior to 0.19.0 contains a supply chain… · CVSS 9.0 · CVE-2026-82021",
-   "content_text": "CRITICAL · ENISA EUVD · NousResearch — Hermes Agent 0.18.2 prior to 0.19.0 contains a supply chain… · CVSS 9.0 · CVE-2026-82021",
-   "date_published": "2026-08-28T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:3df4981a852bbab86d45138b95cd11eee2924e4c",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-64955",
-   "title": "rConfig Core 8.0.0 before 8.2.10 contains an authentication bypass… · CVSS 9.3 · CVE-2026-77915",
-   "content_text": "CRITICAL · ENISA EUVD · rConfig Core 8.0.0 before 8.2.10 contains an authentication bypass… · CVSS 9.3 · CVE-2026-77915",
-   "date_published": "2026-08-24T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:30ced5a7cdee35322095942a9b5772a44cfb7781",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-58810",
-   "title": "Laravel Socialite's Facebook provider contains an authentication bypass… · CVSS 9.2 · CVE-2026-73683",
-   "content_text": "CRITICAL · ENISA EUVD · Laravel Socialite's Facebook provider contains an authentication bypass… · CVSS 9.2 · CVE-2026-73683",
-   "date_published": "2026-08-14T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:60a0925eb30edc450343d0bb3eee36064506e51a",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-58478",
-   "title": "Fosowl — AgenticSeek (commit fc242c7) contains an unauthenticated remote code… · CVSS 9.3 · CVE-2026-72776",
-   "content_text": "CRITICAL · ENISA EUVD · Fosowl — AgenticSeek (commit fc242c7) contains an unauthenticated remote code… · CVSS 9.3 · CVE-2026-72776",
-   "date_published": "2026-08-13T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:ddc8dfbabed737dec61fa631aae97cd6d1184a9b",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-57638",
-   "title": "wolfsoftwaresystemsltd — WolfStack before 25.9.2 contains a hard-coded… · CVSS 9.3 · CVE-2026-73519",
-   "content_text": "CRITICAL · ENISA EUVD · wolfsoftwaresystemsltd — WolfStack before 25.9.2 contains a hard-coded… · CVSS 9.3 · CVE-2026-73519",
-   "date_published": "2026-08-12T00:00:00Z",
-   "tags": [
-    "CRITICAL",
+    "EU · EXPLOITED",
     "ENISA EUVD"
    ]
   }
