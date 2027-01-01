@@ -13,10 +13,54 @@
  ],
  "items": [
   {
-   "id": "urn:sha1:ef8ca3b147369c88afbffcba5d19d44b27bc28c4",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-171485",
-   "title": "Yuzu tech — Kroki Server before 0.37.1 has an unauthenticated remote command… · CVSS 9.8 · CVE-2026-162920",
-   "content_text": "CRITICAL · ENISA EUVD · Yuzu tech — Kroki Server before 0.37.1 has an unauthenticated remote command… · CVSS 9.8 · CVE-2026-162920",
+   "id": "urn:sha1:a868cce87f868a2697861960f76379c8fbd9442e",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172362",
+   "title": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass… · CVSS 9.3 · CVE-2026-163740",
+   "content_text": "CRITICAL · ENISA EUVD · Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass… · CVSS 9.3 · CVE-2026-163740",
+   "date_published": "2027-01-01T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:e361c609ca2ba5ca6f9f83e72168a0d500d0fd47",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172363",
+   "title": "LeeMangold — OpenGRC before 1.1.0 contains a missing authentication… · CVSS 9.3 · CVE-2026-163741",
+   "content_text": "CRITICAL · ENISA EUVD · LeeMangold — OpenGRC before 1.1.0 contains a missing authentication… · CVSS 9.3 · CVE-2026-163741",
+   "date_published": "2027-01-01T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:6cd38312fd3b4c8acca7569a8733d2bb804854c1",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172390",
+   "title": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive… · CVSS 9.3 · CVE-2026-163768",
+   "content_text": "CRITICAL · ENISA EUVD · WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive… · CVSS 9.3 · CVE-2026-163768",
+   "date_published": "2027-01-01T00:00:00Z",
+   "tags": [
+    "CRITICAL",
+    "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:0d829eb658ba60bbc5effb4bf09606dd3b298d4d",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "title": "Halo Service Solutions HaloPSA — Authentication Bypass Using an Alternate Path or Channel ·…",
+   "content_text": "EXPLOITED · CISA KEV · Halo Service Solutions HaloPSA — Authentication Bypass Using an Alternate Path or Channel ·…",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "EXPLOITED",
+    "CISA KEV"
+   ]
+  },
+  {
+   "id": "urn:sha1:509e2fd302f72cd2a28a39c32104ded41cfa6fbe",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172311",
+   "title": "Linksys RE6700 1.2.07.001 — critical vulnerability · CVSS 10.0 · CVE-2026-162960",
+   "content_text": "CRITICAL · ENISA EUVD · Linksys RE6700 1.2.07.001 — critical vulnerability · CVSS 10.0 · CVE-2026-162960",
    "date_published": "2026-12-31T00:00:00Z",
    "tags": [
     "CRITICAL",
@@ -24,14 +68,25 @@
    ]
   },
   {
-   "id": "urn:sha1:62a13b30d1144cf5ada3ecbd28ea1037a586a3d2",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-171476",
-   "title": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support… · CVSS 9.2 · CVE-2026-162918",
-   "content_text": "CRITICAL · ENISA EUVD · OpenSID before 2607.0.1 exposes the PlaywrightController test-support… · CVSS 9.2 · CVE-2026-162918",
+   "id": "urn:sha1:feaf317079bb732d9ec05744d18f0ba6a79e343a",
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172253",
+   "title": "madarco — AgentBox before 0.39.0 contains an argument injection vulnerability… · CVSS 9.3 · CVE-2026-163684",
+   "content_text": "CRITICAL · ENISA EUVD · madarco — AgentBox before 0.39.0 contains an argument injection vulnerability… · CVSS 9.3 · CVE-2026-163684",
    "date_published": "2026-12-31T00:00:00Z",
    "tags": [
     "CRITICAL",
     "ENISA EUVD"
+   ]
+  },
+  {
+   "id": "urn:sha1:a913903800448e565b247dd8d9e23eb8e57f7da2",
+   "url": "https://incidentdatabase.ai/cite/1925#8865",
+   "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod…",
+   "content_text": "AI INCIDENT · AI Incident Database · Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod…",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
    ]
   },
   {
@@ -123,6 +178,17 @@
    ]
   },
   {
+   "id": "urn:sha1:8af8a849749fc353a6f405786620b9db05ef432e",
+   "url": "https://incidentdatabase.ai/cite/1923#8864",
+   "title": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details",
+   "content_text": "AI INCIDENT · AI Incident Database · Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details",
+   "date_published": "2026-12-30T00:00:00Z",
+   "tags": [
+    "AI INCIDENT",
+    "AI Incident Database"
+   ]
+  },
+  {
    "id": "urn:sha1:2588f518410a232e8221d3c6dc33e4132d24d7e2",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
    "title": "GLPI Project / Teclib GLPI — Files or Directories Accessible to External Parties · CVE-2020-15175",
@@ -161,28 +227,6 @@
    "title": "pluginsGLPI GenericObject — Improper Control of Generation of Code · CVE-2026-52728",
    "content_text": "EXPLOITED · CISA KEV · pluginsGLPI GenericObject — Improper Control of Generation of Code · CVE-2026-52728",
    "date_published": "2026-12-29T00:00:00Z",
-   "tags": [
-    "EXPLOITED",
-    "CISA KEV"
-   ]
-  },
-  {
-   "id": "urn:sha1:bec2ab77e087e1c774a1fc219880975be27e5f9e",
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-170176",
-   "title": "TP-Link Systems Inc. — The Omada Controller contains an arbitrary code… · CVSS 9.3 · CVE-2026-126502",
-   "content_text": "CRITICAL · ENISA EUVD · TP-Link Systems Inc. — The Omada Controller contains an arbitrary code… · CVSS 9.3 · CVE-2026-126502",
-   "date_published": "2026-12-29T00:00:00Z",
-   "tags": [
-    "CRITICAL",
-    "ENISA EUVD"
-   ]
-  },
-  {
-   "id": "urn:sha1:b83842c298fc7781b5d1ae70bc8176f253923ac9",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-   "title": "SonicWall SMA1000 Appliances — Authentication Bypass Using an Alternate Path or Channel ·…",
-   "content_text": "EXPLOITED · CISA KEV · SonicWall SMA1000 Appliances — Authentication Bypass Using an Alternate Path or Channel ·…",
-   "date_published": "2026-12-28T00:00:00Z",
    "tags": [
     "EXPLOITED",
     "CISA KEV"
@@ -248,28 +292,6 @@
    "url": "https://incidentdatabase.ai/cite/1912#8776",
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and…",
    "content_text": "AI INCIDENT · AI Incident Database · Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and…",
-   "date_published": "2026-12-26T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:6eeec498816fe8830587585a712b4a17ed6e967c",
-   "url": "https://incidentdatabase.ai/cite/1913#8785",
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-   "content_text": "AI INCIDENT · AI Incident Database · Behind the prompts: What agentic attackers’ own conversations reveal",
-   "date_published": "2026-12-26T00:00:00Z",
-   "tags": [
-    "AI INCIDENT",
-    "AI Incident Database"
-   ]
-  },
-  {
-   "id": "urn:sha1:4966f8843d05f1011ee13df04fd3c689514510bd",
-   "url": "https://incidentdatabase.ai/cite/1914#8798",
-   "title": "Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack",
-   "content_text": "AI INCIDENT · AI Incident Database · Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack",
    "date_published": "2026-12-26T00:00:00Z",
    "tags": [
     "AI INCIDENT",
