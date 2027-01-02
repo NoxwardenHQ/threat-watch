@@ -3,7 +3,7 @@
   <title>Noxwarden threat watch</title>
   <subtitle>Newly exploited vulnerabilities (CISA KEV, ENISA EUVD), critical EU-catalogued vulnerabilities and AI incidents (AI Incident Database), compiled daily.</subtitle>
   <id>https://github.com/NoxwardenHQ/threat-watch</id>
-  <updated>2027-01-01T06:12:51Z</updated>
+  <updated>2027-01-02T05:57:36Z</updated>
   <link href="https://github.com/NoxwardenHQ/threat-watch" />
   <link rel="self" href="https://raw.githubusercontent.com/NoxwardenHQ/threat-watch/main/data/feed.xml" />
   <author>
@@ -11,31 +11,58 @@
     <uri>https://noxwarden.com</uri>
   </author>
   <entry>
-    <id>urn:sha1:a868cce87f868a2697861960f76379c8fbd9442e</id>
-    <title>Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass… · CVSS 9.3 · CVE-2026-163740</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172362" />
+    <id>urn:sha1:e5d157f3d18572d9cf968519e2c431bb7ad6d006</id>
+    <title>D-Link DCS-932L 1.14.04 — critical vulnerability · CVSS 10.0 · CVE-2026-163802</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172675" />
     <updated>2027-01-01T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:e361c609ca2ba5ca6f9f83e72168a0d500d0fd47</id>
-    <title>LeeMangold — OpenGRC before 1.1.0 contains a missing authentication… · CVSS 9.3 · CVE-2026-163741</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172363" />
+    <id>urn:sha1:cd9f8e073105991f5f8a92a0f27c21cd4897856b</id>
+    <title>D-Link DAP-1360 6.08b01/6.15E.UB01 — critical vulnerability · CVSS 9.4 · CVE-2026-163799</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172672" />
     <updated>2027-01-01T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
   <entry>
-    <id>urn:sha1:6cd38312fd3b4c8acca7569a8733d2bb804854c1</id>
-    <title>WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive… · CVSS 9.3 · CVE-2026-163768</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172390" />
+    <id>urn:sha1:243d2b2886fbc2cfa9c24c07c25a1730fabc75a5</id>
+    <title>Cozmoslabs — The TranslatePress – Translate Multilingual sites with AI… · CVSS 9.8 · CVE-2026-156503</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172651" />
     <updated>2027-01-01T00:00:00Z</updated>
     <summary>CRITICAL · ENISA EUVD</summary>
     <category term="CRITICAL" />
     <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:1330e2ce2b96e4abab916502dfbaeb6e3946747c</id>
+    <title>Cyber-incident: Department for Work and Pensions</title>
+    <link href="https://incidentdatabase.ai/cite/1931#8906" />
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:acd338a282c7269985a03ee86c41b59e7ffd04a0</id>
+    <title>Teen charged after Winnipeg teacher bombarded with disturbing images</title>
+    <link href="https://incidentdatabase.ai/cite/1932#8917" />
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:19a228280675c8b1e7532daa622d3e68a5a38063</id>
+    <title>HelloFresh Joins Growing List of Brands Hit by Hackers</title>
+    <link href="https://incidentdatabase.ai/cite/1935#8928" />
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
   </entry>
   <entry>
     <id>urn:sha1:0d829eb658ba60bbc5effb4bf09606dd3b298d4d</id>
@@ -47,27 +74,36 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
-    <id>urn:sha1:509e2fd302f72cd2a28a39c32104ded41cfa6fbe</id>
-    <title>Linksys RE6700 1.2.07.001 — critical vulnerability · CVSS 10.0 · CVE-2026-162960</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172311" />
-    <updated>2026-12-31T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
-    <id>urn:sha1:feaf317079bb732d9ec05744d18f0ba6a79e343a</id>
-    <title>madarco — AgentBox before 0.39.0 contains an argument injection vulnerability… · CVSS 9.3 · CVE-2026-163684</title>
-    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172253" />
-    <updated>2026-12-31T00:00:00Z</updated>
-    <summary>CRITICAL · ENISA EUVD</summary>
-    <category term="CRITICAL" />
-    <category term="ENISA EUVD" />
-  </entry>
-  <entry>
     <id>urn:sha1:a913903800448e565b247dd8d9e23eb8e57f7da2</id>
     <title>Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod…</title>
     <link href="https://incidentdatabase.ai/cite/1925#8865" />
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:dc36e4e44698a904562d1e2581b1746ed6c4124c</id>
+    <title>SECOND AMENDMENT TO THE 2025 UNIVERSAL REGISTRATION DOCUMENT</title>
+    <link href="https://incidentdatabase.ai/cite/1926#8876" />
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:25c14d20dfe7763ed9eb2558fa726894dfd04cff</id>
+    <title>737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks</title>
+    <link href="https://incidentdatabase.ai/cite/1927#8880" />
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>AI INCIDENT · AI Incident Database</summary>
+    <category term="AI INCIDENT" />
+    <category term="AI Incident Database" />
+  </entry>
+  <entry>
+    <id>urn:sha1:5e465c122c12e05664921e190af8a86c88113750</id>
+    <title>Jailbroken AI Agent Ran Two-Week Attack on European Telecom</title>
+    <link href="https://incidentdatabase.ai/cite/1928#8888" />
     <updated>2026-12-31T00:00:00Z</updated>
     <summary>AI INCIDENT · AI Incident Database</summary>
     <category term="AI INCIDENT" />
@@ -146,15 +182,6 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
-    <id>urn:sha1:8af8a849749fc353a6f405786620b9db05ef432e</id>
-    <title>Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details</title>
-    <link href="https://incidentdatabase.ai/cite/1923#8864" />
-    <updated>2026-12-30T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
     <id>urn:sha1:2588f518410a232e8221d3c6dc33e4132d24d7e2</id>
     <title>GLPI Project / Teclib GLPI — Files or Directories Accessible to External Parties · CVE-2020-15175</title>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2020-15175" />
@@ -200,57 +227,48 @@
     <category term="CISA KEV" />
   </entry>
   <entry>
-    <id>urn:sha1:c773bd05834a4e017928d365ec3053aa83d75680</id>
-    <title>Allstate says virtually all company systems now working, over a week after tech outage</title>
-    <link href="https://incidentdatabase.ai/cite/1921#8842" />
-    <updated>2026-12-28T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:101482cd2b5334f2d380649cf32c9edbb083b232</id>
-    <title>Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity</title>
-    <link href="https://incidentdatabase.ai/cite/1916#8807" />
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:0497c0b2b5d27adf7da42bb17659a20cca202b66</id>
-    <title>Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking…</title>
-    <link href="https://incidentdatabase.ai/cite/1918#8823" />
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:cba78a0cce0baef0d9a365148109e4afb36a9393</id>
-    <title>New Records Reveal Problems with Medicare’s AI Prior Authorization Experiment</title>
-    <link href="https://incidentdatabase.ai/cite/1911#8771" />
-    <updated>2026-12-26T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
-    <id>urn:sha1:909cebfc6927e919cc8415984085b09d109bbcbd</id>
-    <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and…</title>
-    <link href="https://incidentdatabase.ai/cite/1912#8776" />
-    <updated>2026-12-26T00:00:00Z</updated>
-    <summary>AI INCIDENT · AI Incident Database</summary>
-    <category term="AI INCIDENT" />
-    <category term="AI Incident Database" />
-  </entry>
-  <entry>
     <id>urn:sha1:086975e5b4ca5f41d94003e316b92f19375f344c</id>
     <title>In the Linux kernel, the following vulnerability has been resolved: tls: set… · CVSS 7.8 · CVE-2026-145930</title>
     <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158386" />
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>EU · EXPLOITED · ENISA EUVD</summary>
     <category term="EU · EXPLOITED" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:9f8db569be589443ce2cf3c7d8239db9547b6b4b</id>
+    <title>Apache Software Foundation — The internal system EJBs used for remote… · CVSS 9.8 · CVE-2026-87756</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-121216" />
+    <updated>2026-11-10T00:00:00Z</updated>
+    <summary>EU · EXPLOITED · ENISA EUVD</summary>
+    <category term="EU · EXPLOITED" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:af1cd2c2d7ace737222c8915e8c898b815a26196</id>
+    <title>craftcms — An unauthenticated SQL injection can occur on the front end of any… · CVSS 9.3 · CVE-2026-115934</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-120517" />
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:b4282719282be234a39eb6e3c145005651f721ee</id>
+    <title>Icinga 2 is an open source monitoring system · CVSS 9.8 · CVE-2026-61550</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-83208" />
+    <updated>2026-09-18T00:00:00Z</updated>
+    <summary>EU · EXPLOITED · ENISA EUVD</summary>
+    <category term="EU · EXPLOITED" />
+    <category term="ENISA EUVD" />
+  </entry>
+  <entry>
+    <id>urn:sha1:f41686699796c95008fadcbf8ecf9e1c073d6be5</id>
+    <title>Denx U-Boot — critical vulnerability · CVSS 9.8 · CVE-2025-70293</title>
+    <link href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-210792" />
+    <updated>2026-08-26T00:00:00Z</updated>
+    <summary>CRITICAL · ENISA EUVD</summary>
+    <category term="CRITICAL" />
     <category term="ENISA EUVD" />
   </entry>
 </feed>
